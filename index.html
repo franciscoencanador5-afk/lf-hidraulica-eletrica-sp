@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L&F Hidráulica e Elétrica | São Paulo</title>
+
+  <meta name="description" content="L&F Hidráulica e Elétrica em São Paulo. Serviços profissionais de hidráulica, elétrica e manutenção com atendimento rápido e seguro." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg-dark: #0f1115;
+      --bg-card: #161a22;
+      --text-main: #ffffff;
+      --text-muted: #b0b3c0;
+      --accent: #f5c518;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)), url('img/hero-hidraulica.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      padding: 0 10%;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .hero h1 {
+      font-size: 3.2rem;
+      font-weight: 900;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 35px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: .3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #000;
+      box-shadow: 0 0 25px rgba(37,211,102,.4);
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-4px);
+    }
+
+    .btn-instagram {
+      background: var(--accent);
+      color: #000;
+      box-shadow: 0 0 25px rgba(245,197,24,.4);
+    }
+
+    .btn-instagram:hover {
+      transform: translateY(-4px);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 100px 10%;
+    }
+
+    .section-title {
+      font-size: 2.4rem;
+      font-weight: 900;
+      margin-bottom: 60px;
+      text-align: center;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border-radius: 18px;
+      overflow: hidden;
+      transition: .4s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 50px rgba(0,0,0,.5);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .service-card-content {
+      padding: 30px;
+    }
+
+    .service-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+    }
+
+    .service-card p {
+      font-size: .95rem;
+      color: var(--text-muted);
+    }
+
+    /* ATENDIMENTO RAPIDO */
+    .fast {
+      min-height: 60vh;
+      background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('img/atendimento-rapido.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .fast h2 {
+      font-size: 2.8rem;
+      font-weight: 900;
+      margin-bottom: 20px;
+    }
+
+    .fast p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0a0c10;
+      padding: 50px 10%;
+      text-align: center;
+    }
+
+    footer p {
+      color: var(--text-muted);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.3rem; }
+      section { padding: 70px 7%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1><span style="color:#ffffff">L&F</span> <span style="color:var(--accent)">Hidráulica e Elétrica</span></h1>
+      <p>Serviços profissionais em hidráulica, elétrica e manutenção. Atendimento rápido em São Paulo, com segurança, qualidade e confiança.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-whatsapp" href="https://wa.me/5511962574754" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a class="btn btn-instagram" href="https://www.instagram.com/l.f.hidraulica.eletrica" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+      </div>
+    </div>
+
+    <div style="display:flex; gap:25px; margin-left:auto;">
+      <div class="service-card" style="max-width:260px;">
+        <img src="https://images.unsplash.com/photo-1620653713380-7a34b773fef8?q=80&w=945&auto=format&fit=crop" alt="Instalações Hidráulicas">
+        <div class="service-card-content">
+          <h3>Instalações Hidráulicas</h3>
+        </div>
+      </div>
+
+      <div class="service-card" style="max-width:260px;">
+        <img src="https://img.freepik.com/fotos-gratis/um-eletricista-masculino-trabalha-em-uma-central-eletrica-com-um-cabo-de-conexao-eletrica_169016-15090.jpg" alt="Serviços Elétricos">
+        <div class="service-card-content">
+          <h3>Serviços Elétricos</h3>
+        </div>
+      </div>
+    </div>
+  </div>lank"><i class="fab fa-instagram"></i> Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <section>
+    <h2 class="section-title">Nossos Serviços</h2>
+    <div class="services">
+      <div class="service-card">
+        <div class="service-card-content">
+          <h3>Hidráulica Completa</h3>
+          <p>Instalação e manutenção de sistemas hidráulicos residenciais, comerciais e industriais, com foco em durabilidade, eficiência e normas técnicas.</p>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-content">
+          <h3>Hidráulica Completa</h3>
+          <p>Instalação e manutenção de sistemas hidráulicos residenciais, comerciais e industriais, com foco em durabilidade, eficiência e normas técnicas.</p>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-content">
+          <h3>Hidráulica Completa</h3>
+          <p>Instalação e manutenção de sistemas hidráulicos residenciais, comerciais e industriais, com foco em durabilidade, eficiência e normas técnicas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATENDIMENTO -->
+  <section class="fast">
+    <div>
+      <h2>Atendimento Rápido em São Paulo</h2>
+      <p>Equipe preparada para atender com agilidade e eficiência em toda a região, garantindo soluções rápidas e seguras.</p>
+      <p style="margin-top:25px; color:#fff;">Entre em contato conosco e solicite o seu orçamento.</p>
+      <a href="https://wa.me/5511962574754" target="_blank" class="btn btn-instagram" style="margin-top:30px; display:inline-block;">WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 L&F Hidráulica e Elétrica • São Paulo</p>
+  </footer>
+
+</body>
+</html>
